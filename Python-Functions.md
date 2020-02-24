@@ -46,7 +46,7 @@ add_two_numbers(5, 2)
 add_two_numbers(10, 3)
 add_two_numbers(0, 8)
     
-# as you can see, I can call it as much times as I want and re-use the adding logic with different parameters. The output of this code is the following.
+# as you can see, I can call it as much times as I want and re-use the adding logic with different parameters.
     
 # since this function returned something (the sum of two numbers), I can use the output in my code.
     
