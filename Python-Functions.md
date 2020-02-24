@@ -1,6 +1,8 @@
 # Python functions
 
-Think of functions as a block of code that you can execute wherever you place them. Functions are portable and you can insert them whenver you want to re-use a certain part of your code. Functions can take input parameters, and return an output.
+Think of functions as a block of code that you can execute wherever you place them. Functions are portable and you can insert them whenever you want to re-use a certain part of your code. Functions can take input parameters, and return an output. You know you are dealing with if it is defined with `def` and if it has parentheses that allow for input parameters. 
+
+Something called "classes" also define things with parentheses, but those are usually defined with capital letters and we're not there yet so we won't discuss it for now.
 
 
 
