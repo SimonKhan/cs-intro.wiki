@@ -1,6 +1,6 @@
 Question: **whats the difference putting input(float()) vs float(input())**
 
-The answer to this question lies in the functions for `input()` and `float()`. You see, when you call a function, the syntax for that is the parentheses "( )". When you see that, you know you are dealing with a function. Both `input` and `float` are functions that execute a certain piece of code. These functions can take inputs, and return outputs.
+The answer to this question lies in the functions for `input()` and `float()`. You see, when you call a function, the syntax for that is defining it with a `def` and calling it with the parentheses "( )". When you see that, you know you are dealing with a function. Both `input` and `float` are functions that execute a certain piece of code. These functions can take inputs, and return outputs.
 
 The answer to your question, lies in the specific inputs and outputs of both of these functions. 
 
