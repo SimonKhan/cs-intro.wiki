@@ -58,7 +58,7 @@ Question: what happens when you do ```float(input())```?
 
 Again, let's break it up.
 
-1. when calling `input()` without any parameters, you are prompting a user to enter something into the terminal without any prompt, and then return a string representation of what that user typed in.
+1. when calling `input()` without any parameters, you are prompting a user to enter something into the terminal without any prompt, and then **returning a string representation** of what that user typed in.
 2. You are taking that string return value, and inputting it into `float()` which will convert a valid string data, into a floating point number.
 3. Essentially, you are converting whatever the user inputs, into a floating point number. If a user types in the letter "c", your program will crash because Python does not know how to convert "c" into a decimal number.
 
