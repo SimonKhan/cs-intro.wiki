@@ -43,6 +43,8 @@ Output (1b)
 
 ## input(float())
 
+Question: what happens when you do ```input(float())```?
+
 When seeing what's going on, break it up into different inputs and outputs.
 
 1. when you call `float()` without any parameters, it will return a `0.0`.
@@ -51,6 +53,9 @@ When seeing what's going on, break it up into different inputs and outputs.
 ```0.0``` and waiting for a user response.
 
 ## float(input())
+
+Question: what happens when you do ```float(input())```?
+
 Again, let's break it up.
 
 1. when calling `input()` without any parameters, you are prompting a user to enter something into the terminal without any prompt, and then return a string representation of what that user typed in.
