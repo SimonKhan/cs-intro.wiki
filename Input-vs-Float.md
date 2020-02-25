@@ -1,8 +1,8 @@
 Question: **whats the difference putting input(float()) vs float(input())**
 
-The answer to this question lies in the functions for `input()` and `float()`. You see, when you call a function, the syntax for that is defining it with a `def` and calling it with the parentheses "( )". When you see that, you know you are dealing with a function. Both `input` and `float` are functions that execute a certain piece of code. These functions can take inputs, and return outputs.
+To answer your question, you have to see what the functions for `input()` and `float()` are doing. You see, when you call a function, the syntax for that is defining it with a `def` and calling it with the parentheses "( )". When you see that, you know you are dealing with a function. Both `input()` and `float()` are functions that execute a certain piece of code. These functions can take inputs, and return outputs.
 
-The answer to your question, lies in the specific inputs and outputs of both of these functions. 
+The answer to your question lies in the specific inputs and outputs of both of these functions. 
 
 ## Input()
 For `input()`, this function can take at most one function parameter called 'prompt'. This is defined in the python documentation
@@ -11,7 +11,7 @@ the `input()` function uses this parameter called 'prompt' and displays it in th
 
 Code (1a)
 ```python
-input("Please enter number: ")
+input("Please enter number: ") # the input is a string "Please enter number: "
 ```
 
 Output (1a) (Prompts user to enter something)
@@ -23,16 +23,15 @@ Please enter number:
 For `float()` this function takes at most one function parameter called 'x'. This is defined in the python documentation
 [https://docs.python.org/3.6/library/functions.html#float](https://docs.python.org/3.6/library/functions.html#float)
 
-Essentially, this function takes in an input "x" and returns a floating point number from whatever x is. Either a string representing a number, or an integer.
+Essentially, this function takes in an input "x" and returns a floating point number from whatever x is. The input can be either a string representing a number, or an integer.
 
 Code (1b)
 ```python
-a = float("2.3")
+a = float("2.3") # the input here is a string "2.3" (as you can see by the quotation marks)
+b = float(5) # the input here is an integer 5. (not a string since it does not have quotation marks)
 
-b = float(5)
-
-print(a)
-print(b)
+print(a) # the output is a floating point number 2.3
+print(b) # the output is a floating point number 5.0
 ```
 
 Output (1b)
